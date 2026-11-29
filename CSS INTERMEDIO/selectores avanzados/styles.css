@@ -1,0 +1,29 @@
+/*SELECTOR POR ATRIBUTO*/
+img [src="gustavo2025.jpg"]{
+    width: 100%;
+}
+
+/*SELECCION DESCENDIENTE*/
+ul li {
+    color: #666
+}
+
+
+/*SELECTOR POR HIJO DIRECTO*/
+li > em {
+    color:#f00;
+}
+
+/*SELECTOR HERMANOS  ADYACENTE*/
+h1 + p {
+    color: blue;
+}
+
+/*SELECTOR DE HERMANOS GENERALES*/
+h1 ~ p {
+    color: blue;
+}
+
+h1, p, li {
+    color:brown;
+}

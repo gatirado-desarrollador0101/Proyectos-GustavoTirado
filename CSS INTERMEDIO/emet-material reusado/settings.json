@@ -1,0 +1,16 @@
+{
+    "List item": {
+        "prefix":"li",
+        "body": [
+     "<li><a href= '${CLIPBOARD}'>${1:LINK_NAME}</a></li>"
+        ],
+    }
+        "description": "Creando un elemento de una lista en un menú"
+    },
+    "Estructura header":    {
+        "prefix": "fullheader",
+        "body": ["header.header>nav.header-nav>ul.header-ul>(li.list-item>a.link")*${1:CANTIDAD}"],
+        "descrption": "Estructura header completa"
+    }
+
+}

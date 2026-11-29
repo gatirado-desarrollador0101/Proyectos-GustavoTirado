@@ -1,0 +1,13 @@
+body {
+    color: blue;
+}
+
+div {
+    font-family: sans-serif;
+    color: red;
+}
+
+h1 {
+    color: inherit;
+}
+

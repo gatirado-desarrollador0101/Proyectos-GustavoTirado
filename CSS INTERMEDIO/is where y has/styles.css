@@ -1,0 +1,39 @@
+section .elemento1,
+section .elemento2,
+section .elemento3 {
+    color: red;
+}
+
+/*MODIFICANDO LOS ELEMENTOS 1,2 Y 3 QUE ESTAN DENTRO DE ALGÚN SECTION*/
+section :is(.elemento1,.elemento2,.elemento3)
+{
+    color: blue;
+}
+
+/*SI QUEREMOS QUE NO CAMBIE LA ESPECIFIDAD , USAMOS WHERE()*/
+
+/*AGARRA SOLAMENTE EL UL*/
+ul + div {
+    background-color: #000;
+}
+
+/*EN CASO DE QUE EL ULLE SIGA UN DIV MODIFICAMOS EL UL*/
+ul:has(+div) {
+    background-color: #000;
+}
+
+div {
+    padding: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+label:has(input:valid), input:valid {
+    color: green;
+}
+
+label:has(input:invalid), input:invalid {
+    color: red;
+}

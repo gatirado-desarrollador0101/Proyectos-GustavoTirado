@@ -1,0 +1,28 @@
+.contenedor {
+    border:2px solid #db7;
+    margin: 20px;
+}
+
+body {
+    margin: 0;
+    background-color: #ededed;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    color: #fff;
+}
+
+.box--blue {
+background-color: #48e;
+}
+
+.box--red {
+     background-color: #f64;
+ padding: 50px;
+
+}

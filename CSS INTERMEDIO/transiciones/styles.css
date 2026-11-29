@@ -1,0 +1,20 @@
+body {
+    margin: 0;
+    font-family: sans-serif;
+    height: 100vh;
+}
+
+.box {
+    width: 120px;
+    height: 120px;
+    background-color: rgb(232, 64, 17);
+    margin-top: 50px;
+   transition: left 1s cubic-bezier(0.17,0.36,0.9,0.45) 2s;
+    color: red;
+    position: relative;
+    left: 0;
+}
+
+body:hover .box {
+    left: 400px;
+}
