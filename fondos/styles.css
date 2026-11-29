@@ -1,0 +1,32 @@
+body {
+    background-color: #48e;
+    margin: 0;
+    font-family: sans-serif;
+    color: #fff;
+
+}
+
+.box {
+    width: 650px;
+    height: 160px;
+    margin: 20px;
+    margin: 0;
+    background: url("gustavo2025.jpg") top / cover fixed #6fa
+   
+}
+
+.opaco
+  {
+    height: 100%;
+    width: 100%;
+    background-color: #8006;
+    }
+
+h2 {
+    background-color: rgba(30, 28, 28, 0.667);
+    padding: 20px;
+    text-align: center;
+    
+}
+
+
