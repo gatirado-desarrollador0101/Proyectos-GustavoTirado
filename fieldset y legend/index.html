@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProducTeso</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="productesostudenticono.png" type="image/png">
+</head>
+<body>
+    <form>
+        <h2>Formulario de Contacto</h2>
+        
+        <fieldset>
+            <legend>INFORMACIÓN BÁSICA</legend><!--SIMPLE INPUTS-->
+        <div class="form_input">
+            <label>Nombre completo
+            <input type="text" placeholder="Gustavo Adolfo" id="nombre">
+            </label>
+            </div>
+        
+            <div class="form_input">
+            <label>Email
+        <input type="email" placeholder="gustavo2025@producteso.edu.co" id="email">
+            </label>
+        </div>
+        <div class="form_input">
+            <label>Asunto
+        <input type="text" placeholder="El asunto de tu mensaje">
+            </label>
+        </div>
+        </fieldset>
+
+      <!--SELECT & OPTION-->  
+         <div class="form_input" >
+    <label>Tipo de usuario
+<select name="type-of-user">
+    <option value="user1">Administrativa</option>
+    <option value="user2">Profesor</option>
+    <option value="user3">Estudiante</option>
+    <option value="user4">Padre de Familia</option>
+</select>
+    </label>
+         </div>
+
+    <!--DATALIST & OPTION-->
+          <div class="form_input" >
+    <label>Referido
+    <input list="referente" name="ree">
+    <datalist id="referente" name="type-of-user">
+    <option value="Administrativa">Funcionarios del colegio: Secretaria(o),Tesorero(a),Personal de aseo, Bibliotecaria(o),otros.</option>
+    <option value="Rectoría">Rector(a) de la institución.</option>
+    <option value="Empresa">Empresas de la ciudad.</option>
+    <option value="Padre de familia">Padres de familia de los estudiantes de la Institución Educativa.</option>
+<datalist>
+    </label>
+         </div>
+
+<!--TEXTAREA-->
+        <div class="form_input">
+        <label>Mensaje
+        <textarea rows="8"  placeholder="Envía tu mensaje..." id="mensaje"></textarea>
+        </label>
+     </div> 
+
+     <div class="form_input">
+        
+        <label>Acepto los <a href="terms.html" target="_blank">términos y condiciones</a>
+            <input type="checkbox" class="checkbox">
+        </label>
+       </div>
+    </form>
+</body>
+</html>
