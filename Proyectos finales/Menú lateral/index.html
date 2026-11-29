@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProducTeso</title>
+    <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet"/>
+</head>
+<body> 
+   <aside class="sidebar">
+    <form class="sidebar__form">
+        <input type="checkbox" id="open-menu">
+        <label class="material-symbols-outlined" for="open-menu">close</label>
+        <label class="material-symbols-outlined open-button" for ="open-menu">double_arrow</label>
+    </form>
+    <picture>
+        <source srcset="student2025small.png" media="(max-width:57.5rem)">
+        <img src="student2025medio.png">
+    </picture>
+    <nav class="sidebar__nav">
+     <ul>
+        <li class="sidebar__item">
+            <span class="material-symbols-outlined">Notifications</span>
+            <a href="#">Notifications</a>
+        </li>
+        <li class="sidebar__item">
+            <span class="material-symbols-outlined">mail</span>
+            <a href="#">Messages</a>
+        </li>
+        <li class="sidebar__item">
+            <span class="material-symbols-outlined">Shopping_cart</span>
+            <a href="#">Cart</a>
+        </li>
+        <li class="sidebar__item">
+            <span class="material-symbols-outlined">account_balance</span>
+            <a href="#">Balance</a>
+        </li>
+        <li class="sidebar__item">
+            <span class="material-symbols-outlined">settings</span>
+            <a href="#">settings</a>
+        </li>
+     </ul>
+ </nav>
+ <div class="sidebar__profile "></div>
+ <ul>
+    <li class="sidebar__item item--profile">
+        <img src="gustavo2025small.png">
+        <span class="profile-option">PROFILE</span>
+    </li>
+    <li class="sidebar__item ">
+        <span class="material-symbols-outlined">logout</span>
+            <a href="#">logout</a>
+    </li>
+ </ul>
+   </aside>
+</body>
+</html>
