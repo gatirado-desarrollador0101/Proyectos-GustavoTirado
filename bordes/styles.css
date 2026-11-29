@@ -1,0 +1,14 @@
+body {
+    background-color: black;
+}
+
+input {
+    margin: 5px;
+    padding: 6px 9px;
+    border:20px 20px ;
+    border-bottom: 1px solid white;
+    background: transparent;
+    color: greenyellow;
+    border-radius: 3px;
+}
+
