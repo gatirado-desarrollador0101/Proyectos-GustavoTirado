@@ -1,0 +1,51 @@
+body {
+margin: 0;
+font-family: sans-serif;
+padding: 20px;
+--color-principal:#48e;
+--tamaño-principal: 2.4rem;
+}
+* {
+    box-sizing: border-box;
+}
+
+.box {
+    display: grid;
+    place-content: center;
+    color: #fff;
+    margin: 120px auto;
+    font-size: 30px;
+    padding: 0 40px;
+font-size: clamp(var(--tamaño-principal),2.2vw,4rem);
+    border: 6px solid #000;
+}
+
+
+.box:first-child {
+    background-color: var(--color-principal);
+}
+
+
+.box:nth-child(2){
+    color: var(--color-principal);
+    border: 6px solid var(--color-principal);
+}
+
+.box p {
+    --color-principal:#f44;
+    color: var(--color-principal);
+}
+h1 {
+    font-size: 2.2em;
+    margin-bottom: 0;
+}
+
+body > p {
+color: var(--color-principal);
+font-size: 40px;
+}
+@property --color-principal {
+    syntax: "<color>";
+    inherits: false;
+    initial-value: #48e;
+}
