@@ -1,0 +1,12 @@
+p {
+    height: 100vh;
+    width: 100vw;
+    font-size: 30px;
+    overflow: hidden;
+}
+
+img {
+    width: 1200px;
+    height: 1200px;
+}
+
