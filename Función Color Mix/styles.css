@@ -1,0 +1,15 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: montserrat;
+    background-color: #f44;
+}
+
+img {
+    max-width: 100%;
+    clip-path:  polygon(10% 25%, 35% 25%, 35% 0%, 65% 0%, 65% 25%, 90% 25%, 90% 50%, 65% 50%, 65% 100%, 35% 100%, 35% 50%, 10% 50%);polygon(0 0, 100% 0, 100% 21%, 33% 78%, 100% 78%, 100% 78%, 100% 100%, 0 100%, 0 73%, 61% 21%, 0 21% );
+    border: 10px solid #f44;
+}
