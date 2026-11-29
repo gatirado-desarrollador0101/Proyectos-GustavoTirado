@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --color-principal: #48e;
+    --alto-del-box: 600px;
+}
+
+body {
+margin: 0;
+font-family: sans-serif;
+}
+
+.box {
+    font-size: 30px;
+    padding: 0 40px;
+    font-size: ;
+    border: 6px solid #000;
+}
+
+.box:first-child {
+    height: var(--alto-del-box);
+}
+
+.box:nth-child(2) {
+    height: calc(100vh - clamp(2.4rem,2.2vw,4rem));
+    overflow: auto;
+}
+
