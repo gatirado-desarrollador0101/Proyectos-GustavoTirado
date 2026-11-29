@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Libros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <a href="#" class="logo">Librería Online</a>
+                <ul class="nav-links">
+                    <li><a href="#featured">Destacados</a></li>
+                    <li><a href="#cart">Carrito (<span id="cart-count">0</span>)</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section id="featured">
+            <h2>Libros Destacados</h2>
+            <div id="book-list" class="book-grid">
+                </div>
+        </section>
+
+        <hr>
+
+        <section id="cart">
+            <h2>Carrito de Compras</h2>
+            <div id="cart-items">
+                </div>
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <button id="clear-cart">Vaciar Carrito</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Tienda de Libros Online</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
